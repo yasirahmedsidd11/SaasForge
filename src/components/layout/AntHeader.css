@@ -1,0 +1,92 @@
+/**
+ * Ant Header Styles
+ */
+
+.ant-header {
+    position: sticky;
+    top: 0;
+    z-index: 999;
+    padding: 0;
+    box-shadow: 0 2px 8px rgba(0, 0, 0, 0.06);
+}
+
+.ant-header__container {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    height: 100%;
+    padding: 0 24px;
+    max-width: 100%;
+}
+
+.ant-header__left {
+    display: flex;
+    align-items: center;
+    gap: 16px;
+}
+
+.ant-header__menu-btn {
+    font-size: 18px;
+}
+
+.ant-header__logo {
+    cursor: pointer;
+    user-select: none;
+}
+
+.ant-header__logo h1 {
+    margin: 0;
+    font-size: 20px;
+    font-weight: 700;
+    background: linear-gradient(135deg, #3b82f6 0%, #8b5cf6 100%);
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+    background-clip: text;
+}
+
+.ant-header__menu {
+    flex: 1;
+    border-bottom: none;
+    margin: 0 24px;
+}
+
+.ant-header__actions {
+    display: flex;
+    align-items: center;
+}
+
+.ant-header__theme-btn {
+    font-size: 18px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.ant-header__user {
+    cursor: pointer;
+    padding: 4px 8px;
+    border-radius: 8px;
+    transition: background-color 0.2s;
+}
+
+.ant-header__user:hover {
+    background-color: rgba(0, 0, 0, 0.04);
+}
+
+[data-theme='dark'] .ant-header__user:hover {
+    background-color: rgba(255, 255, 255, 0.08);
+}
+
+.ant-header__username {
+    font-weight: 500;
+}
+
+@media (max-width: 768px) {
+    .ant-header__menu {
+        display: none;
+    }
+
+    .ant-header__username {
+        display: none;
+    }
+}

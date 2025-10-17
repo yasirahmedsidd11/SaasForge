@@ -1,0 +1,47 @@
+/**
+ * Ant Footer Styles
+ */
+
+.ant-footer {
+    text-align: center;
+    padding: 24px 50px;
+    border-top: 1px solid rgba(5, 5, 5, 0.06);
+}
+
+[data-theme='dark'] .ant-footer {
+    border-top-color: rgba(255, 255, 255, 0.12);
+}
+
+.ant-footer__container {
+    max-width: 1200px;
+    margin: 0 auto;
+}
+
+.ant-footer__content {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    flex-wrap: wrap;
+    gap: 16px;
+}
+
+.ant-footer__text {
+    font-size: 14px;
+}
+
+.ant-footer__links {
+    display: flex;
+    gap: 24px;
+}
+
+.ant-footer__social {
+    display: flex;
+    gap: 16px;
+}
+
+@media (max-width: 768px) {
+    .ant-footer__content {
+        flex-direction: column;
+        text-align: center;
+    }
+}

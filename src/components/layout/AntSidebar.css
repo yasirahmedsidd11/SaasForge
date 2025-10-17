@@ -1,0 +1,34 @@
+/**
+ * Ant Sidebar Styles
+ */
+
+.ant-sidebar {
+    box-shadow: 2px 0 8px rgba(0, 0, 0, 0.06);
+}
+
+.ant-sidebar__logo {
+    height: 64px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    border-bottom: 1px solid rgba(5, 5, 5, 0.06);
+    margin-bottom: 8px;
+}
+
+[data-theme='dark'] .ant-sidebar__logo {
+    border-bottom-color: rgba(255, 255, 255, 0.12);
+}
+
+.ant-sidebar__logo h2 {
+    margin: 0;
+    font-size: 18px;
+    font-weight: 700;
+    background: linear-gradient(135deg, #3b82f6 0%, #8b5cf6 100%);
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+    background-clip: text;
+}
+
+.ant-sidebar__menu {
+    border-right: none;
+}

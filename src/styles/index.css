@@ -1,0 +1,8 @@
+/**
+ * Styles Entry Point
+ * Import all global styles
+ */
+
+@import './variables.css';
+@import './global.css';
+@import './animations.css';

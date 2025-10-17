@@ -1,0 +1,64 @@
+{
+    "common": {
+        "welcome": "Welcome",
+        "loading": "Loading...",
+        "error": "Error",
+        "success": "Success",
+        "cancel": "Cancel",
+        "confirm": "Confirm",
+        "save": "Save",
+        "delete": "Delete",
+        "edit": "Edit",
+        "search": "Search",
+        "filter": "Filter",
+        "clear": "Clear",
+        "submit": "Submit",
+        "back": "Back",
+        "next": "Next",
+        "previous": "Previous",
+        "close": "Close"
+    },
+    "auth": {
+        "login": "Login",
+        "logout": "Logout",
+        "register": "Register",
+        "email": "Email",
+        "password": "Password",
+        "forgotPassword": "Forgot Password?",
+        "rememberMe": "Remember Me",
+        "firstName": "First Name",
+        "lastName": "Last Name",
+        "confirmPassword": "Confirm Password",
+        "acceptTerms": "I accept the Terms and Conditions",
+        "signIn": "Sign In",
+        "signUp": "Sign Up",
+        "welcomeBack": "Welcome Back",
+        "createAccount": "Create Account"
+    },
+    "dashboard": {
+        "title": "Dashboard",
+        "welcome": "Welcome back!",
+        "totalUsers": "Total Users",
+        "activeUsers": "Active Users",
+        "revenue": "Revenue",
+        "growth": "Growth"
+    },
+    "users": {
+        "title": "Users",
+        "subtitle": "Manage your users",
+        "addUser": "Add User",
+        "editUser": "Edit User",
+        "deleteUser": "Delete User",
+        "userDetails": "User Details"
+    },
+    "settings": {
+        "title": "Settings",
+        "profile": "Profile",
+        "preferences": "Preferences",
+        "security": "Security",
+        "notifications": "Notifications",
+        "language": "Language",
+        "theme": "Theme",
+        "save": "Save Settings"
+    }
+}
